@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Smart Queue Buster</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    form {
+      max-width: 400px;
+      margin: 20px auto;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #fff;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #bbb;
+    }
+    button {
+      background: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Admin Panel</h1>
+
+  <form id="queueForm">
+    <label for="customerName">Customer Name:</label>
+    <input type="text" id="customerName" placeholder="Enter name" required>
+
+    <button type="submit">Add to Queue</button>
+  </form>
+
+  <div id="queueList">
+    <h2>Current Queue</h2>
+    <ul id="queueItems"></ul>
+  </div>
+
+  <script>
+    const queueForm = document.getElementById("queueForm");
+    const queueItems = document.getElementById("queueItems");
+
+    queueForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("customerName").value;
+
+      const li = document.createElement("li");
+      li.textContent = name;
+      queueItems.appendChild(li);
+
+      document.getElementById("customerName").value = "";
+    });
+  </script>
+
+</body>
+</html>

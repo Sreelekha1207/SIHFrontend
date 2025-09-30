@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Hospital Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Hospital Queue</h1>
+    </header>
+
+    <main>
+        <h2>Book Your Token</h2>
+        <form id="bookingForm">
+            <label for="state">Select State:</label>
+            <select id="state" required>
+                <option value="">--Choose State--</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Telangana">Telangana</option>
+            </select>
+
+            <label for="hospital">Select Hospital:</label>
+            <select id="hospital" required>
+                <option value="">--Choose Hospital--</option>
+                <option value="Apollo">Apollo</option>
+                <option value="KIMS">KIMS</option>
+            </select>
+
+            <label for="service">Select Service:</label>
+            <select id="service" required>
+                <option value="">--Choose Service--</option>
+                <option value="Heart Checkup">Heart Checkup</option>
+                <option value="General Checkup">General Checkup</option>
+            </select>
+
+            <button type="submit">Book Token</button>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
